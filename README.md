@@ -3,8 +3,8 @@
 <td width="50%">
 
 Hello, I'm zxkmm, AKA sommermorgentraum, AKA zix;  
-I do backend and embedded development, as well as infosec, radio frequency, audio, a bit EE and a bit frontend.  
-I write C++, JS, TS, Python *and a bit C*;  
+I do backend and embedded development, as well as infosec, radio frequency, audio, EE and frontend.  
+I write C++, JS, TS, Python and C;  
 I'm learning RTL;  
 Email me: gh@zxkmm.com  
 Site: https://zxkmm.com
@@ -13,8 +13,8 @@ Site: https://zxkmm.com
 <td width="50%">
 
 你好，我是zxkmm，别名Sommermorgentraum和zix；  
-我懂后端，嵌入式，信息安全，射频，音频，一点前端和一点硬件；  
-我写C++， JS，TS，Python和一点点C;  
+我懂后端，嵌入式，信息安全，射频，音频，硬件和前端；  
+我写C++， JS，TS，Python和C;  
 我在学RTL；  
 邮箱: gh@zxkmm.com 
 
